@@ -1,7 +1,6 @@
 Welcome to the optionChoise wiki!
 # 
-The tool is to rearrange the option price downloaded by yfinance. So we can evaluate if it a good time to buy/sell options
-from yfinance API
+The tool is to rearrange the option price downloaded by yfinance. Evaluate if it is a good time/price to buy/sell options
 ## download to csv as
 ![image](https://user-images.githubusercontent.com/127351945/223858170-ca925315-5eea-48bd-bbf5-d5eda9d9ed9f.png)
 rearrange it to see how option price changes with time/stockPrice
